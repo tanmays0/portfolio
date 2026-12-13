@@ -51,7 +51,7 @@ export default async function ResumePage({ params }: Props) {
           <AccentButton
             as="a"
             href={site.resumePdf}
-            download="resume.pdf"
+            download="Tanmay_Shinde_CV.pdf"
             tone="ghost"
           >
             {tc("download")}

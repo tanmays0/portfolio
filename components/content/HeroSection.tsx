@@ -12,7 +12,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 const STATS = [
   { value: 10, decimals: 0, suffix: "+", label: "projects shipped", color: "bg-vivid-orange" },
-  { value: 20, decimals: 0, suffix: "+", label: "certifications", color: "bg-coral-pink" },
+  { value: 20, decimals: 0, suffix: "", label: "certifications", color: "bg-coral-pink" },
   { value: 50, decimals: 0, suffix: "+", label: "technologies", color: "bg-main" },
   { value: 8.5, decimals: 1, suffix: "", label: "CGPA / 10", color: "bg-bold-yellow" },
 ] as const;

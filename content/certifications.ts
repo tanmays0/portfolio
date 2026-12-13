@@ -16,6 +16,63 @@ export type Certification = {
 
 export const certifications: Certification[] = [
   {
+    id: "aws-cloud-foundations",
+    type: "certification",
+    image: "/certifications/previews/aws-cloud-foundations.jpg",
+    certificateImage: "/certifications/previews/aws-cloud-foundations.jpg",
+    certificatePdf: "/certifications/pdfs/aws-cloud-foundations.pdf",
+    verifyHref: "https://www.credly.com/go/nHWkVJV2",
+    title: "AWS Academy Graduate — Cloud Foundations",
+    description:
+      "AWS Academy Cloud Foundations training badge — core cloud concepts across a 20-hour curriculum.",
+    keyPoints: [
+      "AWS cloud concepts",
+      "Core AWS services",
+      "Security & architecture basics",
+      "20-hour Academy curriculum",
+    ],
+    issuer: "AWS Academy",
+    obtainedDate: "Oct 2026",
+  },
+  {
+    id: "react-native-board-infinity",
+    type: "certification",
+    image: "/certifications/previews/react-native-board-infinity.jpg",
+    certificateImage: "/certifications/previews/react-native-board-infinity.jpg",
+    certificatePdf: "/certifications/pdfs/react-native-board-infinity.pdf",
+    verifyHref: "https://coursera.org/verify/E959WTC1VSZM",
+    title: "Cross Platform Mobile Development with React Native",
+    description:
+      "Build cross-platform mobile apps with React Native — Board Infinity on Coursera.",
+    keyPoints: [
+      "React Native components",
+      "Cross-platform UI",
+      "Mobile navigation",
+      "iOS & Android targets",
+    ],
+    issuer: "Board Infinity · Coursera",
+    obtainedDate: "Nov 2026",
+  },
+  {
+    id: "flutter-dart-ibm",
+    type: "certification",
+    image: "/certifications/previews/flutter-dart-ibm.jpg",
+    certificateImage: "/certifications/previews/flutter-dart-ibm.jpg",
+    certificatePdf: "/certifications/pdfs/flutter-dart-ibm.pdf",
+    verifyHref: "https://coursera.org/verify/JRG45N1K32J8",
+    title: "Flutter and Dart: Developing iOS, Android, and Mobile Apps",
+    description:
+      "Flutter and Dart for iOS, Android, and mobile app development — IBM Skills Network.",
+    keyPoints: [
+      "Flutter widgets",
+      "Dart language",
+      "iOS & Android apps",
+      "Mobile UI patterns",
+    ],
+    issuer: "IBM · Coursera",
+    obtainedDate: "Nov 2026",
+  },
+  {
     id: "packt-mern-stack",
     type: "specialization",
     image: "/certifications/previews/packt-mern-stack.jpg",

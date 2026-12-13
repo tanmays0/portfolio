@@ -94,7 +94,9 @@ export default async function ProjectDetailPage({ params }: Props) {
       </section>
 
       <div className="mt-8 flex flex-wrap gap-3">
-        <ExternalLinkButton href={project.liveUrl} label={tc("liveWebsite")} />
+        {project.liveUrl ? (
+          <ExternalLinkButton href={project.liveUrl} label={tc("liveWebsite")} />
+        ) : null}
         <ExternalLinkButton href={project.githubUrl} label={tc("github")} />
       </div>
 
